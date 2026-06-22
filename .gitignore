@@ -1,0 +1,22 @@
+# Ignore everything by default, then whitelist only what we want to track:
+# Python source, images, the paper PDF, and the README.
+*
+
+# Re-include directories so git can descend into them
+!*/
+
+# Whitelisted file types / files
+!*.py
+!*.png
+!*.pdf
+!README.md
+!.gitignore
+
+# Explicitly drop heavy / generated / environment artifacts even if nested
+.venv/
+.ipython/
+.jupyter/
+.mpl/
+.playwright/
+__pycache__/
+.ipynb_checkpoints/
